@@ -1,22 +1,9 @@
-<p align="center">
-Infrastructure, distributed systems, and developer platforms.
-</p>
+I build software and work on infrastructure, distributed systems, and developer tools.
 
-<p align="center">
-  <a href="https://upayan.dev">Website</a> ·
-  <a href="https://linkedin.com/in/upayanmazumder">LinkedIn</a> ·
-  <a href="https://discord.gg/wQTZcXpcaY">Discord</a> ·
-  <a href="https://instagram.com/upayan.mazumder">Instagram</a> ·
-  <a href="https://github.com/sponsors/upayanmazumder">Sponsor</a>
-</p>
+Currently a Junior Software Engineer at [797th LLC](https://797th.com/), working on AI pipelines and Rust, and a Full Stack Developer Intern at [ACEVO Global](https://acevoglobal.com/), working with Astro and Python.
 
-<p align="center">
-  <a href="https://github.com/upayanmazumder/dotfiles">dotfiles</a> ·
-  <a href="https://github.com/upayanmazumder/cluster">cluster</a>
-</p>
+I mostly use TypeScript, Go, Rust, Python, Node.js, Next.js, PostgreSQL, Redis, Docker, and Kubernetes.
 
-### About
+[Website](https://upayan.dev) · [LinkedIn](https://linkedin.com/in/upayanmazumder) · [Discord](https://discord.gg/wQTZcXpcaY) · [Instagram](https://instagram.com/upayan.mazumder) · [Sponsor](https://github.com/sponsors/upayanmazumder)
 
-- Junior Software Engineer at [797th LLC](https://797th.com/) - AI pipelines & rust.
-- Full Stack Developer Intern at [ACEVO Global](https://acevoglobal.com/) - astro & python.
-- Stack: TypeScript, Go, Rust, Python, Node.js, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Helm, ArgoCD.
+[dotfiles](https://github.com/upayanmazumder/dotfiles) · [cluster](https://github.com/upayanmazumder/cluster)
