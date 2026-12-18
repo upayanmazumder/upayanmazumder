@@ -17,5 +17,6 @@ Infrastructure, distributed systems, and developer platforms.
 
 ### About
 
-- Junior Software Engineer at [797th LLC](https://797th.com/) - backend, Rust, and AI pipelines.
+- Junior Software Engineer at [797th LLC](https://797th.com/) - AI pipelines & rust.
+- Full Stack Developer Intern at [ACEVO Global](https://acevoglobal.com/) - astro & python.
 - Stack: TypeScript, Go, Rust, Python, Node.js, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Helm, ArgoCD.
